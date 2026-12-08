@@ -1,4 +1,4 @@
-# Resuelve C — Descargas
+﻿# Resuelve C — Descargas
 
 Este repositorio **solo distribuye las versiones compiladas** de *Resuelve C*, una
 aplicación Android **offline** para resolver ejercicios de lenguaje C escritos en
@@ -41,7 +41,7 @@ para ver todas las versiones.
 
 El modelo GGUF **no está incluido** en el APK. Puedes:
 
-- descargarlo por WiFi desde la propia app (~491 MB), o
+- descargarlo por WiFi desde la propia app (~491 MB, con reanudación y verificación), o
 - importar un archivo `.gguf` que ya tengas en el teléfono.
 
 ## Firma e integridad
@@ -50,7 +50,7 @@ El modelo GGUF **no está incluido** en el APK. Puedes:
 - SHA-256 del certificado:
   `608791A8251437A30CDDE7D70183139750A96CF1A23834690CD54F466236A0AF`
 - SHA-256 del APK v2.3:
-  `02CB96C6E431C611B5BB42E9CF201ED111020A816F50BD0220EAFEDBE26CB76A`
+  `A6E9735FBE1EF9B97A97AB57F74EA4A573D04DCB47BBB76865BAAE836481754D`
 
 Verificar en Windows:
 
