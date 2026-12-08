@@ -1,4 +1,4 @@
-﻿# Resuelve C — Descargas
+# Resuelve C — Descargas
 
 Este repositorio **solo distribuye las versiones compiladas** de *Resuelve C*, una
 aplicación Android **offline** para resolver ejercicios de lenguaje C escritos en
