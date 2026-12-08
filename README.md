@@ -8,7 +8,7 @@ español.
 
 ## Descargar la última versión
 
-**➡️ [Descargar ResuelveC-2.2-arm64.apk](https://github.com/onsi19/resuelve-c-releases/releases/download/v2.2/ResuelveC-2.2-arm64.apk)**
+**➡️ [Descargar ResuelveC-2.3-arm64.apk](https://github.com/onsi19/resuelve-c-releases/releases/download/v2.3/ResuelveC-2.3-arm64.apk)**
 
 O entra en [Releases](https://github.com/onsi19/resuelve-c-releases/releases/latest)
 para ver todas las versiones.
@@ -49,17 +49,18 @@ El modelo GGUF **no está incluido** en el APK. Puedes:
 - Firmado con: `CN=Resuelve C, OU=Desarrollo, O=Raule, L=Caracas, ST=Distrito Capital, C=VE`
 - SHA-256 del certificado:
   `608791A8251437A30CDDE7D70183139750A96CF1A23834690CD54F466236A0AF`
-- SHA-256 del APK v2.2:
-  `306C4C90AE24A4DC2A8099D063178C132B8EE34B7572F7BF89A73B2B280C88AB`
+- SHA-256 del APK v2.3:
+  `02CB96C6E431C611B5BB42E9CF201ED111020A816F50BD0220EAFEDBE26CB76A`
 
 Verificar en Windows:
 
 ```bat
-certutil -hashfile ResuelveC-2.2-arm64.apk SHA256
+certutil -hashfile ResuelveC-2.3-arm64.apk SHA256
 ```
 
 ## Historial
 
+- **v2.3** — Backup sin el modelo GGUF y descarga reanudable con verificación SHA-256.
 - **v2.2** — Verificación con TinyCC, modelo descargable por WiFi, 115 plantillas.
 - **v2.1** — Descarga del modelo y 8 ejercicios de estructuras (OCW).
 - **v2.0** — Motor híbrido: plantillas + IA local.
